@@ -1,0 +1,6 @@
+{
+  "name": "Auriona",
+  "description": "Unified Multi-Portal Healthcare Ecosystem with AI Lab Report Interpreter, EHR & Doorstep Services",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
